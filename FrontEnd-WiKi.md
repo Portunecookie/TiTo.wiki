@@ -3,12 +3,16 @@
 mainAxisAlignment: MainAxisAlignment.center -> 중앙 정렬
 
 ### button
-foregroundColor: 글자 색 바꿀 때 사용
+* foregroundColor: 글자 색 바꿀 때 사용
 
 ### padding
-EdgeInsets.all : 모든 방향 패딩
-EdgeInsets.only : 원하는 방향 패딩
-EdgeInsets.symmetric: 상하, 좌우 다르게
+* EdgeInsets.all : 모든 방향 패딩
+* EdgeInsets.only : 원하는 방향 패딩
+* EdgeInsets.symmetric: 상하, 좌우 다르게
 
 ### margin
-SizedBox 위젯을 사용해 공간을 차지시켜 margin 되는 것 처럼 가능
+* SizedBox 위젯을 사용해 공간을 차지시켜 margin 되는 것 처럼 가능
+
+### img
+* color 써서 색 변경 및 투명화 가능
+* Opacity를 사용하여도 가능하지만 성능적으로 좋지 않다 그래서 color 위주로 사용
