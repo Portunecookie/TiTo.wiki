@@ -17,6 +17,7 @@ mainAxisAlignment: MainAxisAlignment.center -> 중앙 정렬
 * color 써서 색 변경 및 투명화 가능
 * Opacity를 사용하여도 가능하지만 성능적으로 좋지 않다 그래서 color 위주로 사용
 
-###
+### List
 * List.of 배열 복사
 * shuffle로 배열 랜덤 배치 가능
+* ListView : 길이를 모르는 목록을 가져올 때 사용
