@@ -38,3 +38,6 @@ mainAxisAlignment: MainAxisAlignment.center -> 중앙 정렬
 
 ### navbar 만들 때 
 * appbar사용
+
+### TextField 글자 입력
+* 로그인 유효성 검사 때 사용하면 될거 같음
