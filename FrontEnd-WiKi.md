@@ -28,5 +28,13 @@ mainAxisAlignment: MainAxisAlignment.center -> 중앙 정렬
 * DateFormat 
 
 
+
+
+## 기능
+
+### 실시간 댓글 
+* 이걸로 가능할 듯
+<img width="362" alt="image" src="https://github.com/Portunecookie/TiTo/assets/74090222/8fd785c8-44a9-4d77-b475-df57bae96e6f">
+
 ### navbar 만들 때 
 * appbar사용
