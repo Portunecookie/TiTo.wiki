@@ -21,3 +21,8 @@ mainAxisAlignment: MainAxisAlignment.center -> 중앙 정렬
 * List.of 배열 복사
 * shuffle로 배열 랜덤 배치 가능
 * ListView : 길이를 모르는 목록을 가져올 때 사용
+
+
+### date
+* intl 설치 후 사용
+* DateFormat 
