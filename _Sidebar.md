@@ -5,6 +5,9 @@
 * [daily scrum 6.29](https://github.com/Portunecookie/TiTo/wiki/daily-scrum-6.29)
 * [daily scrum 6.30](https://github.com/Portunecookie/TiTo/wiki/daily-scrum-6.30)
 * [daily scrum 7.1](https://github.com/Portunecookie/TiTo/wiki/daily-scrum-7.1)
+* [daily scrum 7.2](https://github.com/Portunecookie/TiTo/wiki/daily-scrum-7.2)
+* [daily scrum 7.3](https://github.com/Portunecookie/TiTo/wiki/daily-scrum-7.3)
+* [daily scrum 7.4](https://github.com/Portunecookie/TiTo/wiki/daily-scrum-7.4)
 
 ## FrontEnd WiKi
 * [FrontEnd WiKi](https://github.com/Portunecookie/TiTo/wiki/FrontEnd-WiKi)
