@@ -44,4 +44,5 @@ mainAxisAlignment: MainAxisAlignment.center -> 중앙 정렬
 
 ### TextEditingController
 * 입력된 텍스트를 수정가능
-* 사용후 불필요하게 메모리를 잡아 먹어서 
+* 사용후 불필요하게 메모리를 잡아 먹어서 dispose해줘야한다
+<img width="244" alt="image" src="https://github.com/Portunecookie/TiTo/assets/74090222/9259ff27-779b-486f-a111-7beb441ba92a">
