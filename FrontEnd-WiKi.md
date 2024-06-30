@@ -26,3 +26,7 @@ mainAxisAlignment: MainAxisAlignment.center -> 중앙 정렬
 ### date
 * intl 설치 후 사용
 * DateFormat 
+
+
+### navbar 만들 때 
+* appbar사용
