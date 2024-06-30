@@ -41,3 +41,7 @@ mainAxisAlignment: MainAxisAlignment.center -> 중앙 정렬
 
 ### TextField 글자 입력
 * 로그인 유효성 검사 때 사용하면 될거 같음
+
+### TextEditingController
+* 입력된 텍스트를 수정가능
+* 사용후 불필요하게 메모리를 잡아 먹어서 
